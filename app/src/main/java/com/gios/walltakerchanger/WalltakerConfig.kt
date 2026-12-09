@@ -3,7 +3,7 @@ package com.gios.walltakerchanger
 import android.content.SharedPreferences
 import android.net.Uri
 
-const val DEFAULT_WALLTAKER_SERVER = "https://walltaker.joi.how"
+const val DEFAULT_WALLTAKER_SERVER = "https://www.walltaker.com"
 
 fun walltakerServer(sharedPreferences: SharedPreferences): String {
     val savedServer = sharedPreferences.getString("serverUrl", DEFAULT_WALLTAKER_SERVER)
